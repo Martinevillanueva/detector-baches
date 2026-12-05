@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Entorno de Python y cachés
+.venv/
+__pycache__/
+*.pyc
+
+# Videos, resultados y datasets (muy pesados; se regeneran con los scripts)
+video/
+resultados*/
+descargas/
+coco_src/
+ds_*/
+dataset_pozos/
+revision/
+minado_pozos/
+*.zip
+*.mp4
+
+# Entrenamientos (los modelos finales están en modelos/)
+runs/
+*.log
+
+# Pesos base que Ultralytics baja solo
+yolo11s-seg.pt
+sam2.1_b.pt
