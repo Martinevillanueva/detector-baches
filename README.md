@@ -77,7 +77,7 @@ Opciones útiles:
 
 Las fotos del dataset no están en el repo. El dataset final, listo para entrenar, está en Drive:
 
-**[dataset_pozos.zip (589 MB)](PONER_ACA_EL_LINK_DE_DRIVE)**: 2.280 fotos de train, 95 de valid y
+*[dataset_pozos.zip (589 MB)]*: 2.280 fotos de train, 95 de valid y
 47 de test, con las etiquetas revisadas. Adentro, `LEEME.txt` explica el origen y la licencia de
 cada grupo de fotos.
 
